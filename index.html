@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Orange Pieces by ADIN — Small things, big heart</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141210;color:#f3ede4;font-family:Georgia,serif;line-height:1.6}
+.wrap{max-width:1080px;margin:auto;padding:28px 20px 70px}nav{display:flex;justify-content:space-between;align-items:center;font-family:Arial,sans-serif;font-size:14px;letter-spacing:.12em}
+.logo{font-size:20px}.logo b{color:#e8913a}.hero{text-align:center;padding:80px 10px 50px}.hero .orange{font-size:54px}
+h1{font-size:clamp(38px,7vw,68px);font-weight:normal;margin:10px 0}h1 em{color:#e8913a}.sub{color:#cbbfa9;font-size:20px;max-width:640px;margin:auto}
+.note{border:1px solid #4a3b28;background:#1d1915;border-radius:14px;padding:16px 20px;text-align:center;font-family:Arial,sans-serif;font-size:15px;margin:30px auto;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:36px}
+.card{background:#1d1915;border:1px solid #33291d;border-radius:18px;padding:26px;min-height:230px;display:flex;flex-direction:column}
+.kind{font-family:Arial,sans-serif;font-size:12px;letter-spacing:.18em;color:#e8913a;text-transform:uppercase}
+.card p{font-size:23px;flex:1}.price{font-family:Arial,sans-serif;color:#cbbfa9}.btn{display:inline-block;margin-top:12px;background:#e8913a;color:#191008;padding:11px 18px;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold}
+h2{font-size:34px;font-weight:normal;text-align:center;margin:70px 0 10px}.story{max-width:720px;margin:auto;text-align:center;color:#ddd2bf;font-size:19px}
+footer{text-align:center;color:#8d7f6a;font-family:Arial,sans-serif;font-size:13px;margin-top:70px}
+</style></head><body><div class="wrap">
+<nav><div class="logo">🍊 The Orange <b>Pieces</b></div><div>BY ADIN</div></nav>
+<section class="hero"><div class="orange">🍊</div><h1>Small things.<br><em>Very big heart.</em></h1>
+<p class="sub">Simple words. Deep meaning. For people who love silently — a peeled orange, a cup of tea, ten more seconds.</p></section>
+<div class="note">🌱 <b>Opening soon.</b> This is our first collection preview — checkout is not live yet, no fake buttons. Tap “I want this” and tell us on WhatsApp; first buyers get first news.</div>
+<div class="grid" id="grid"></div>
+<h2>Why an orange?</h2>
+<p class="story">I gave you orange pieces. That small thing was my love. I did not clean the white parts carefully — if I cleaned it too perfectly, you would see how much I love you. So I hid my love a little. Because I loved you too much.</p>
+<p class="story" style="margin-top:18px">Every design here is original words by ADIN. Printed only when you order — no waste, no boxes of unsold shirts. Made to order, shipped to your door.</p>
+<footer>The Orange Pieces by ADIN · Preview collection · Prices in USD, shipping calculated at checkout when live</footer>
+</div><script>
+const P=[["Poster","Small orange, very big heart.",28],["Mug","Did you eat? — that means I love you.",22],["T-shirt","I said ok. I meant: stay.",26],["Hoodie","Love is hungry, and still says: Eat.",44],["Poster","He loves them, and they love Him.",28],["Tote bag","Ten more seconds.",24],["Mug · Adin Jokes","I'm not sleeping. I'm checking my eyelids.",22],["Poster · Dari Roots","دل تنگ — my heart is tight. I miss you.",28],["Notebook","For the words I didn't say.",20],["T-shirt","I remember everything about you.",26]];
+document.getElementById('grid').innerHTML=P.map(p=>`<div class="card"><div class="kind">${p[0]}</div><p>“${p[1]}”</p><div class="price">$${p[2]} · made to order</div><a class="btn" href="https://wa.me/93797614321?text=${encodeURIComponent('I want this: '+p[1]+' ('+p[0]+')')}" target="_blank" rel="noopener">I want this</a></div>`).join('');
+</script></body></html>
